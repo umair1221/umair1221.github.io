@@ -20,7 +20,7 @@
 
 window.SITE = {
   updated: "December 2026",
-  scholar: { citations: 391, hindex: 10, asOf: "Nov 2026" }
+  scholar: { citations: 409, hindex: 10, asOf: "Dec 2026" }
 };
 
 /* News: newest first. "date" is shown as-is. Months are approximate
