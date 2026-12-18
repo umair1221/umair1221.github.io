@@ -246,14 +246,12 @@
   /* --------------------------------------------------------------- theme */
   var root = document.documentElement;
   function currentTheme() {
-    var t = root.getAttribute("data-theme");
-    if (t) return t;
-    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
   $("#themeToggle").addEventListener("click", function () {
     var next = currentTheme() === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) {}
+    try { localStorage.setItem("theme-v2", next); } catch (e) {}
   });
 
   /* ---------------------------------------------------------- mobile nav */

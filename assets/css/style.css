@@ -14,17 +14,7 @@
   --wrap: 1080px; --gutter: 24px; --radius: 12px;
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #111113; --surface: #18181b; --surface-2: #202024;
-    --text: #ececee; --text-2: #bdbdc4; --muted: #8e8e97;
-    --line: #2a2a2f; --line-2: #39393f;
-    --accent: #f29a62; --accent-ink: #ffb88c; --accent-soft: #33221a;
-    --gold: #e0bc5c; --gold-soft: #2e2715; --pre: #9fbbe0; --pre-soft: #1d2735;
-    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 12px 30px -14px rgba(0,0,0,.65);
-    color-scheme: dark;
-  }
-}
+/* light by default, dark only when the visitor picks it with the toggle */
 :root[data-theme="dark"] {
   --bg: #111113; --surface: #18181b; --surface-2: #202024;
   --text: #ececee; --text-2: #bdbdc4; --muted: #8e8e97;
@@ -71,10 +61,6 @@ h1, h2, h3 { margin: 0; font-family: var(--display); font-weight: 600; }
 .i-moon { display: none; }
 :root[data-theme="dark"] .i-sun { display: none; }
 :root[data-theme="dark"] .i-moon { display: block; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .i-sun { display: none; }
-  :root:not([data-theme="light"]) .i-moon { display: block; }
-}
 .menu-btn { display: none; }
 
 /* hero */

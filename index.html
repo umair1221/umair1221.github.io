@@ -17,16 +17,16 @@
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/umair-nawaz.jpg">
-  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafaf9">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261218b">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261218c">
 
   <script>
-    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+    /* light by default, dark only when the visitor chose it */
+    try { var t = localStorage.getItem("theme-v2"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
   </script>
 
   <script type="application/ld+json">
@@ -303,7 +303,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/js/data.js?v=20261218b"></script>
-  <script src="assets/js/main.js?v=20261218b"></script>
+  <script src="assets/js/data.js?v=20261218c"></script>
+  <script src="assets/js/main.js?v=20261218c"></script>
 </body>
 </html>
