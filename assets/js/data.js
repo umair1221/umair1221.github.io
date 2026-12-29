@@ -122,9 +122,9 @@ window.PUBS = [
   {
     id: "khan2026surgicalreview", year: 2026, type: "journal",
     title: "Surgical Scene Understanding in the Era of Foundation AI Models: A Comprehensive Review",
-    authors: ["Ufaq Khan", "Umair Nawaz", "Adnan Qayyum", "Shazad Ashraf", "Yutong Xie", "Muhammad Haris Khan", "Muhammad Bilal", "Junaid Qadir"],
+    authors: ["Ufaq Khan", "Umair Nawaz", "Adnan Qayyum", "Insha Baig", "Mahmood Alam", "Shazad Q. Ashraf", "Yutong Xie", "Muhammad Haris Khan", "Muhammad Bilal", "Junaid Qadir"],
     venue: "IEEE Access", venueFull: "IEEE Access",
-    links: { arxiv: "https://arxiv.org/abs/2502.14886" }
+    links: { paper: "https://doi.org/10.1109/ACCESS.2026.3729436", arxiv: "https://arxiv.org/abs/2502.14886", project: "https://ufaqkhan.github.io/Awesome-Surgical-Scene-Understanding/" }
   },
   {
     id: "nawaz2025agrisurvey", year: 2025, type: "preprint",
