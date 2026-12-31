@@ -117,7 +117,7 @@ window.PUBS = [
     title: "Calibration-Aware Semi-Supervised Fetal Head Segmentation with Boundary-Positive Contrast",
     authors: ["Ufaq Khan", "Umair Nawaz", "Tajamul Ashraf", "…", "Muhammad Haris Khan"],
     venue: "MIDL 2026", venueFull: "Medical Imaging with Deep Learning",
-    links: { paper: "https://proceedings.mlr.press/v315/khan26a.html" }
+    links: { paper: "https://proceedings.mlr.press/v315/khan26a.html", project: "https://ufaqkhan.github.io/UltraSemiNet-page/" }
   },
   {
     id: "khan2026surgicalreview", year: 2026, type: "journal",
